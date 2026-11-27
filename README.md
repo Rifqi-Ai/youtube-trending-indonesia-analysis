@@ -2,7 +2,7 @@
 
 Analisis performa video trending YouTube Indonesia: kategori yang mendominasi, kanal yang paling konsisten, dan kaitan waktu terbit dengan lama video bertahan di daftar trending.
 
-**Dashboard interaktif (HTML):** berkas `index.html` di repo ini.
+**Dashboard interaktif (HTML):** versi online di GitHub Pages: https://rifqi-ai.github.io/youtube-trending-indonesia-analysis/ (berkas sumbernya `index.html` di repo ini).
 **Dashboard Google Sheets:** https://docs.google.com/spreadsheets/d/1yuJMntfYQhghn5OkOt1UVWrhEPTiAbWOl354TGAEcMw
 **Dashboard Excel:** dibangun dari template Panel de ventas (iaExcel) di atas data yang sama; berkas tersedia pada penulis.
 
